@@ -2,21 +2,39 @@
 
 A festive terminal-based Christmas tree animation with colorful blinking lights. This repository contains two Python scripts that display animated ASCII art Christmas trees in your terminal.
 
+```
+        *
+       ***
+      *****
+     *******
+    *********
+   ***********
+  *************
+ ***************
+*****************
+       |||
+       |||
+```
+
 ## Scripts
 
 ### 1. christmas_tree_script.py
+
 An animated Christmas tree with colorful blinking lights that displays song lyrics typing out character by character next to the tree.
 
 Features:
+
 - Christmas tree with randomly colored blinking lights
 - Animated text that types out song lyrics
 - Blinking cursor effect
 - Synchronized animations
 
 ### 2. just_the_christmas_tree.py
+
 A simpler version that displays just the animated Christmas tree with blinking lights, without the lyrics.
 
 Features:
+
 - Christmas tree with randomly colored blinking lights
 - Clean, minimal animation
 
@@ -46,6 +64,7 @@ Press `Ctrl+C` to stop either script and return to your normal terminal.
 ## How It Works
 
 Both scripts use ANSI escape codes to:
+
 - Position the cursor at specific locations in the terminal
 - Apply colors to the tree's lights
 - Clear the screen and hide/show the cursor
